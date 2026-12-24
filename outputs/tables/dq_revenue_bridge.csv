@@ -1,0 +1,8 @@
+step_order,step,step_type,line_rows,invoices,revenue_gbp,pct_of_loaded_rows,pct_of_loaded_revenue
+0,Loaded rows (both sheets combined),start,1067371,53628,19287250.57,100.0,100.0
+1,Less: exact duplicate rows,exclusion,34335,5391,431716.87,3.22,2.24
+2,Less: cancellations / returns (Invoice C%),exclusion,19104,8292,-1462050.61,1.79,-7.58
+3,"Less: non-product stock codes (postage, fees, manual, adjustments, tests)",exclusion,4612,4443,673722.67,0.43,3.49
+4,"Less: non-positive quantity or price (stock adjustments, zero-price)",exclusion,5963,5330,0.0,0.56,0.0
+5,Less: missing Customer ID (unattributed guest product sales),exclusion,226761,2922,2575278.9,21.24,13.35
+6,Net attributed product revenue,result,776596,36594,17068582.74,72.76,88.5
