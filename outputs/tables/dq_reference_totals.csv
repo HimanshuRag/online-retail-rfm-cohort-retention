@@ -1,0 +1,6 @@
+measure,line_rows,revenue_gbp
+Loaded line value (both sheets),1067371,19287250.57
+Deduplicated recorded line value,1033036,18855533.7
+"Valid product sales (incl. guest checkouts, before returns)",1003357,19643861.64
+Net attributed product revenue (identified customers),776596,17068582.74
+Product cancellations linked to a Customer ID,17587,-709990.03

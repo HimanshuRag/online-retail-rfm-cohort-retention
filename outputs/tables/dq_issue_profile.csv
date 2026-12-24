@@ -1,0 +1,10 @@
+check_order,data_quality_check,line_rows,revenue_gbp
+1,"Rows loaded from sheet ""Year 2009-2010""",525461,9539484.63
+2,"Rows loaded from sheet ""Year 2010-2011""",541910,9747765.93
+3,Exact duplicate rows (extra copies removed),34335,431716.87
+4,"Cancellation rows (Invoice LIKE 'C%'), deduplicated",19104,-1462050.61
+5,"Rows with missing Customer ID, deduplicated",235151,2565542.41
+6,"Rows with Quantity <= 0, deduplicated",22496,-1462424.18
+7,"Rows with Price <= 0, deduplicated",6019,-158676.14
+8,"Rows with non-product stock code, deduplicated",5801,-71865.37
+9,"Rows with missing Description, deduplicated",4275,0.0

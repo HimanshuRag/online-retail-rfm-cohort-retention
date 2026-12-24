@@ -1,0 +1,26 @@
+stock_code,example_description,line_rows,invoices,revenue_gbp
+POST,POSTAGE,2086,2084,110430.41
+DOT,DOTCOM POSTAGE,1425,1425,309844.1
+M,Manual,1392,1290,-83311.28
+C2,CARRIAGE,277,277,13136.0
+D,Discount,173,151,-12879.63
+S,SAMPLES,101,37,-5991.11
+BANK CHARGES,Bank Charges,100,95,-35482.25
+ADJUST,Adjustment by john on 26/01/2010 17,67,67,6835.24
+AMAZONFEE,AMAZON FEE,36,36,-221520.5
+GIFT_0001_20,to push order througha s stock was,29,29,471.06
+GIFT_0001_30,Dotcomgiftshop Gift Voucher £30.00,29,29,610.09
+CRUK,CRUK Commission,16,16,-7933.43
+GIFT_0001_10,Dotcomgiftshop Gift Voucher £10.00,16,16,126.21
+TEST001,This is a test product.,15,15,202.5
+GIFT_0001_50,Dotcomgiftshop Gift Voucher £50.00,8,8,253.59
+GIFT_0001_40,Dotcomgiftshop Gift Voucher £40.00,7,7,166.09
+B,Adjust bad debt,6,6,-147614.08
+GIFT_0001_80,Dotcomgiftshop Gift Voucher £80.00,4,4,0.0
+ADJUST2,Adjustment by Peter on Jun 25 2010,3,3,731.05
+GIFT_0001_70,Dotcomgiftshop Gift Voucher £70.00,3,3,59.57
+GIFT_0001_60,(no description),2,2,0.0
+GIFT_0001_90,(no description),2,2,0.0
+TEST002,This is a test product.,2,2,1.0
+C3,(no description),1,1,0.0
+GIFT,(no description),1,1,0.0

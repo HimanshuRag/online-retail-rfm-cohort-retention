@@ -1,0 +1,5 @@
+metric,cohort_customers,active_customers,retention_pct
+"Month-1 retention, 2010-01 to 2011-10 cohorts (pooled)",4682,982,20.97
+"Month-3 retention, 2010-01 to 2011-08 cohorts (pooled)",4273,901,21.09
+"Month-6 retention, 2010-01 to 2011-05 cohorts (pooled)",3957,730,18.45
+"Month-12 retention, 2010-01 to 2010-11 cohorts (pooled)",3288,606,18.43
