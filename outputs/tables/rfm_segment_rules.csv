@@ -1,0 +1,26 @@
+r_score,f_score,segment,customers
+5,5,Champions,567
+5,4,Champions,261
+5,3,Potential Loyalists,179
+5,2,New Customers,110
+5,1,New Customers,54
+4,5,Champions,332
+4,4,Champions,303
+4,3,Potential Loyalists,252
+4,2,Promising,170
+4,1,Promising,114
+3,5,Loyal Customers,199
+3,4,Loyal Customers,319
+3,3,Need Attention,269
+3,2,About to Sleep,189
+3,1,About to Sleep,194
+2,5,Cannot Lose Them,56
+2,4,At Risk,214
+2,3,At Risk,283
+2,2,Hibernating,317
+2,1,Hibernating,300
+1,5,Cannot Lose Them,16
+1,4,At Risk,73
+1,3,At Risk,187
+1,2,Lost,385
+1,1,Lost,509
