@@ -1,0 +1,19 @@
+# Raw data and databases (downloaded / rebuilt locally, never committed)
+_raw/
+data/raw/
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+*.xls
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
